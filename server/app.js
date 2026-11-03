@@ -38,6 +38,7 @@ app.use(helmet({
         "https://cdn.tailwindcss.com",
         "https://unpkg.com",
         "https://cdn.jsdelivr.net",
+        "https://app.termly.io",
       ],
       styleSrc: [
         "'self'",
@@ -60,6 +61,11 @@ app.use(helmet({
         "https://cdn.tailwindcss.com",
         "https://fonts.googleapis.com",
         "https://fonts.gstatic.com",
+        "https://app.termly.io",
+      ],
+      frameSrc: [
+        "'self'",
+        "https://app.termly.io",
       ],
     },
   },

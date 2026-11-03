@@ -7,6 +7,25 @@
   <title>Esplitter – Expense Tracker & Splitter</title>
   <meta name="description"
     content="Track personal expenses and split group bills with friends - offline first, smart insights." />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://esplitter.onrender.com/" />
+  <meta property="og:title" content="Esplitter – Expense Tracker & Splitter" />
+  <meta property="og:description" content="Track personal expenses and split group bills with friends - offline first, smart insights." />
+  <meta property="og:image" content="https://esplitter.onrender.com/images/og-banner.png" />
+  <meta property="og:site_name" content="Esplitter" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://esplitter.onrender.com/" />
+  <meta name="twitter:title" content="Esplitter – Expense Tracker & Splitter" />
+  <meta name="twitter:description" content="Track personal expenses and split group bills with friends - offline first, smart insights." />
+  <meta name="twitter:image" content="https://esplitter.onrender.com/images/og-banner.png" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://esplitter.onrender.com/" />
+
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -156,6 +175,10 @@
   </style>
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="manifest" href="/manifest.json" />
+
+  <!-- Termly Cookie Consent Auto-Blocker -->
+  <!-- TODO: Replace YOUR_TERMLY_WEBSITE_UUID with your actual Termly website UUID -->
+  <script type="text/javascript" src="https://app.termly.io/resource-blocker/YOUR_TERMLY_WEBSITE_UUID?autoBlock=on"></script>
 </head>
 
 <body>
@@ -500,6 +523,25 @@
             <p id="upi-msg" class="text-primary text-center font-label-sm"></p>
             <p id="upi-error" class="form-error"></p>
           </form>
+
+          <div class="glass-card p-6 rounded-2xl space-y-4 shadow-lg border border-outline-variant/10">
+            <h4 class="font-label-md text-primary font-bold uppercase tracking-widest px-2">Legal</h4>
+            <div class="space-y-2">
+              <!-- TODO: Replace # with your actual Termly Privacy Policy URL -->
+              <a href="#" id="link-privacy-policy" target="_blank" rel="noopener noreferrer"
+                class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-surface-container-high transition-colors text-on-surface">
+                <span class="material-symbols-outlined text-primary">privacy_tip</span>
+                <span class="font-label-md">Privacy Policy</span>
+                <span class="material-symbols-outlined text-on-surface-variant ml-auto text-base">open_in_new</span>
+              </a>
+              <button id="btn-open-terms" type="button"
+                class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-surface-container-high transition-colors text-on-surface w-full text-left">
+                <span class="material-symbols-outlined text-primary">gavel</span>
+                <span class="font-label-md">Terms &amp; Conditions</span>
+                <span class="material-symbols-outlined text-on-surface-variant ml-auto text-base">chevron_right</span>
+              </button>
+            </div>
+          </div>
 
           <button id="btn-profile-logout" class="w-full py-4 border border-error/30 text-error font-bold rounded-full hover:bg-error/5 transition-colors">Logout Account</button>
       </div>

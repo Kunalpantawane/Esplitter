@@ -578,6 +578,13 @@ document.getElementById('form-register').addEventListener('submit', async (e) =>
     }
 })();
 
+// "Terms & Conditions" button in Settings → Legal section
+document.getElementById('btn-open-terms')?.addEventListener('click', () => {
+    const modal = document.getElementById('modal-terms');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+});
+
 // Logout (header button)
 document.getElementById('btn-logout').addEventListener('click', async () => {
     Auth.stopAutoRefresh();
