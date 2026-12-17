@@ -3,6 +3,6 @@ node_modules/
 plan.md
 doc/
 .agents/
-AGENTS.md 
-skill-lock.json 
-
+AGENTS.md
+skill-lock.json
+facts.toml
